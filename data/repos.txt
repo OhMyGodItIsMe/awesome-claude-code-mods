@@ -1473,6 +1473,7 @@ Fahim-2135/crew
 Fahim-2135/praxis
 falconsw/cost-info
 faleiro-thiago/claude-skills-mods
+falistos/cold-cache-guard
 falkoro/claude-code-secrets
 falkoro/claude-scenes
 falkoro/clawd-cartoons
@@ -2460,6 +2461,7 @@ KeepGlide/askaway-user
 keisato848/claude-mods
 keithwalsh/claude-code-mods
 Keksuccino/ClaudeApp-CommitPush
+kellybushing/miscic
 kelokchan/optimize-prompt
 Kelvi-Maycon/claude-code-mods
 kenanbendz/claude-mod-luxafor
@@ -4067,6 +4069,7 @@ sandipchitale/gui-editor
 Sanexxxx777/claude-cache-timer
 SanjayPG/claude-code-usage-tracker
 Sansay411/Clawd_Music_Claude_Code_Plugin
+Sansay411/Plugin_ClawdMusic
 santiagosuarezalf/claude-mod-english-note
 santiagosuarezalf/claude-mods-universidad
 santisanudo13/claude-hud
@@ -4210,6 +4213,7 @@ shichang4fun/claude-mods
 ShiftinBits/constellation-claude
 Shifty-Eye-Games/claude-mods
 shihchengwei-lab/cc-mod-shouldnt-you-know
+shijieli-physics/claude-mods
 shijieli708-ship-it/claude-mods
 shimo4228/harness-scope
 Shin-junyeob/working_place
